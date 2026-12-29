@@ -6,6 +6,8 @@ Dashboard interactivo desarrollado en **Python** y **Streamlit** para la explora
 
 ---
 
+La app carga el archivo completo del mes, así que las métricas salen de todos los viajes y no de una muestra.
+
 ## Descripción General
 
 Esta aplicación web interactiva permite analizar la distribución espacio-temporal de los viajes de Uber en NYC. El objetivo es identificar **patrones de demanda por hora del día y día de la semana**, visualizar la **concentración geográfica** de viajes en un mapa interactivo y consultar métricas agregadas en tiempo real a través de un panel organizado en pestañas.
@@ -24,12 +26,11 @@ Esta aplicación web interactiva permite analizar la distribución espacio-tempo
 ## Funcionalidades del Dashboard
 
 - **Métricas Generales (KPIs):**
-  - Registros cargados en la muestra.
+  - Total de viajes del mes.
   - Viajes del período filtrado.
   - Promedio de viajes por día.
   - Hora pico de actividad.
 - **Filtro Lateral Dinámico:**
-  - Selección de la **muestra de filas** a procesar (10.000 a 100.000).
   - Selector de **rango de fechas** disponible.
   - Selector de **rango horario** (0 a 23 hs).
   - Control de **zonas con más recogidas** a visualizar.
@@ -50,8 +51,8 @@ El dataset proviene del repositorio de datos públicos de prueba de Streamlit (`
 
 ### 1. Clona el repositorio
 ```bash
-git clone https://github.com/mmartinnnnnn/Uber-NYC-Dashboard.git
-cd Uber-NYC-Dashboard
+git clone https://github.com/mmartinnnnnn/uber-nyc-dashboard.git
+cd uber-nyc-dashboard
 ```
 
 ### 2. Instala las dependencias
